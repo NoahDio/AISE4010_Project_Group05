@@ -12,7 +12,7 @@ Finalist: **GRU** with parameters of: width 64, 2 layers, lr 3.95e-4.
 
 ## Dataset
 Saugeen River daily flow, 1915-01-01 to 1979-12-31 (23,741 days), from the Monash Time Series Forecasting Archive:
-https://zenodo.org/records/4656058 (CC BY 4.0). See `data/README.md`.
+https://zenodo.org/records/4656058 (CC BY 4.0).
 
 ## Setup
 ```bash
@@ -20,26 +20,21 @@ pip install -r requirements.txt
 ```
 
 ## Run order
-1. Place `saugeenday_dataset.tsf` in `data/`.
-2. Open `AISE4010_Project_Group05.ipynb` and run **Run All**. Cells run top to bottom:
-   
-   Stage 1: data, split, baseline, MLP, CNN, CNN grid search 
-   
-   Stage 2: RNN, GRU, TCN, random-search HPO, model selection
-   
-   Stage 3: Transformer, finalist, single test evaluation, uncertainty, failure analysis 
-   
-   Jetson deployment notes
-   
+1. Place saugeenday_dataset.tsf in data.
+2. Open AISE4010_Project_Group05.ipynb and run **Run All**. Cells run top to bottom:
+   Stage 1: data, split, baseline, MLP, CNN, CNN grid search  
+   Stage 2: RNN, GRU, TCN, random-search HPO, model selection  
+   Stage 3: Transformer, finalist, single test evaluation, uncertainty, failure analysis  
+   Jetson deployment notes  
    Conclusion
 
 ## Expected runtime
 About 40 minutes with most of it being Stage 2 and Stage 3 random searches.
 
 ## Repository contents
-AISE4010_Project_Group05.ipynb : The single authoritative notebook, executed with outputs 
-requirements.txt : Dependencies 
-data/README.md : Dataset source, licence and placement 
+AISE4010_Project_Group05.ipynb : The single authoritative notebook, executed with outputs  
+requirements.txt : Dependencies  
+data/README.md : Dataset source, licence and placement  
 JetsonDeployment/ : Jetson deployment script, weights and captured logs 
 
 ## Reproducibility
