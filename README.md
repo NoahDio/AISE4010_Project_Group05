@@ -18,7 +18,6 @@ https://zenodo.org/records/4656058 (CC BY 4.0). See `data/README.md`.
 ```bash
 pip install -r requirements.txt
 ```
-Developed on Google Colab (Python 3.13, CPU, PyTorch 2.x).
 
 ## Run order
 1. Place `saugeenday_dataset.tsf` in `data/`.
@@ -33,10 +32,15 @@ Developed on Google Colab (Python 3.13, CPU, PyTorch 2.x).
 About 40 minutes with most of it being Stage 2 and Stage 3 random searches.
 
 ## Repository contents
+
 AISE4010_Project_Group05.ipynb : The single authoritative notebook, executed with outputs 
+
 requirements.txt : Dependencies 
+
 data/README.md : Dataset source, licence and placement 
+
 models/saugeen_finalist.pt : Locked GRU finalist (TorchScript, training scaler embedded) 
+
 JetsonDeployment/ : Jetson deployment script, weights and captured logs 
 
 ## Reproducibility
