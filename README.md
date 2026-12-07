@@ -38,7 +38,4 @@ data/README.md : Dataset source, licence and placement
 JetsonDeployment/ : Jetson deployment script, weights and captured logs 
 
 ## Reproducibility
-Seed 2026 for NumPy and PyTorch, chronological 60/20/20 split, scaler fit on training data only.
-
-## Final commit
-`<paste the final commit hash here after your last push>`
+Seed 2026 for NumPy and PyTorch, chronological 60/20/20 split, scaler fit on training data only.=
